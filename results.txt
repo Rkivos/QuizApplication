@@ -1,0 +1,4 @@
+Mark Marcos|BSIT 2B|Computer|10|10
+Mark Marcos|BSIT 2B|Science|10|10
+Mark Marcos|BSIT 2B|General|10|10
+Mark Anthony Marcos|ACT 2B|Computer|10|10

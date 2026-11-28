@@ -1,0 +1,40 @@
+Computer|CPU stands for?|Central Process Unit|Central Processing Unit|Computer Unit|Control Program|B
+Computer|RAM stands for?|Read Access Memory|Random Access Memory|Rapid Module|Run Access|B
+Computer|Brain of computer?|Monitor|CPU|Mouse|Keyboard|B
+Computer|SSD is used for?|Storage|Internet|Audio|Power|A
+Computer|Windows is a?|Browser|Operating System|Game|CPU|B
+Computer|Shortcut for Copy?|Ctrl+X|Ctrl+V|Ctrl+C|Ctrl+P|C
+Computer|HTML means?|Hyper Text Markup Language|High Text Language|Home Tool|None|A
+Computer|Python is a?|Programming Language|Hardware|Virus|App|A
+Computer|Mouse is a?|Output|Input|Storage|Software|B
+Computer|Monitor is a?|Input|Output|CPU|Memory|B
+Science|Water freezes at?|0°C|50°C|100°C|10°C|A
+Science|Red Planet?|Earth|Mars|Jupiter|Venus|B
+Science|H2O is?|Salt|Water|Air|Iron|B
+Science|Largest planet?|Mars|Earth|Jupiter|Saturn|C
+Science|Sun is a?|Planet|Star|Moon|Rock|B
+Science|Plants make food by?|Photosynthesis|Respiration|Digestion|Evaporation|A
+Science|Gas we breathe?|CO2|Oxygen|Hydrogen|Nitrogen|B
+Science|Human heart chambers?|2|3|4|5|C
+Science|Boiling point of water?|50°C|80°C|90°C|100°C|D
+Science|Earth satellite?|Sun|Mars|Moon|Venus|C
+Math|5 x 6 = ?|28|30|32|35|B
+Math|12 + 8 = ?|18|19|20|21|C
+Math|9² = ?|18|72|81|99|C
+Math|100 ÷ 4 = ?|20|25|30|40|B
+Math|15 - 7 = ?|6|7|8|9|C
+Math|7 x 8 = ?|54|56|58|64|B
+Math|Square root of 64?|6|7|8|9|C
+Math|50 + 25 = ?|65|70|75|80|C
+Math|11 x 11 = ?|111|121|131|101|B
+Math|90 ÷ 10 = ?|8|9|10|11|B
+General|Capital of Philippines?|Manila|Cebu|Davao|Baguio|A
+General|Days in a week?|5|6|7|8|C
+General|National hero?|Bonifacio|Rizal|Aguinaldo|Luna|B
+General|Christmas month?|October|November|December|January|C
+General|Color of banana?|Blue|Yellow|Red|Pink|B
+General|Hours in one day?|12|18|24|30|C
+General|Our planet?|Mars|Earth|Venus|Jupiter|B
+General|Ocean is made of?|Sand|Salt Water|Ice|Stone|B
+General|Stars on PH flag?|2|3|4|5|B
+General|Most Handsome Men in the Philippines|Piolo Pascual|James Reid|Mark Marcos|Daniel Padilla|C
